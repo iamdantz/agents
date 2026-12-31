@@ -1,0 +1,15 @@
+model = "gpt-6.2-sol"
+
+# Compact before 272k tokens, where the API doubles the input price.
+model_auto_compact_token_limit = 250000
+
+# Left unset on purpose, because the default is the better value:
+# model_reasoning_effort       each model uses its own default
+# plan_mode_reasoning_effort   plan mode uses its own default
+# model_verbosity              already low
+# tool_output_token_limit      already trims long output at 10k tokens
+# memories                     off
+# model_instructions_file      would replace the built-in instructions
+
+[tui]
+theme = "ansi"

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Clarify requirements"
+  short_description: "Settle the open decisions before work starts"
+
+policy:
+  allow_implicit_invocation: false

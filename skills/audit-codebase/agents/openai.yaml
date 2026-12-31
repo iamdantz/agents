@@ -1,0 +1,6 @@
+interface:
+  display_name: "Audit codebase"
+  short_description: "Rank what is worth fixing in a repository"
+
+policy:
+  allow_implicit_invocation: false

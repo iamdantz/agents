@@ -1,0 +1,6 @@
+interface:
+  display_name: "Hand off session"
+  short_description: "Write a document so another session can continue"
+
+policy:
+  allow_implicit_invocation: false
