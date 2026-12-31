@@ -43,9 +43,9 @@ Open with two or three sentences on what the project does, the load you assumed 
 
 For each finding:
 
-> **3. Late orders are billed to the wrong day** (`billing/close.py:41`)
-> An order placed at 00:30 in Berlin counts as the previous day, because the job takes the date from a server that runs in UTC.
-> Fix: calculate the day once, in the shop's time zone. Small change.
+> **3. A failed import still deletes the old catalog** (`catalog/import.py:58`)
+> The job empties the table before it reads the new file. If the file is damaged, the shop shows no products until someone restores them.
+> Fix: read the file first, then replace the rows in one transaction. Small change.
 
 Use plain language that works for someone who hasn't seen the code. Leave out empty groups. Keep to about 15 findings, and say how many smaller ones you left out. A short list, or none, is a valid result.
 
