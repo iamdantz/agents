@@ -1,6 +1,0 @@
-interface:
-  display_name: "TDD"
-  short_description: "Build in small cycles that start with a failing test"
-
-policy:
-  allow_implicit_invocation: false

@@ -1,6 +1,0 @@
-interface:
-  display_name: "Subagent-driven development"
-  short_description: "Run a written plan through subagents and check the result"
-
-policy:
-  allow_implicit_invocation: false

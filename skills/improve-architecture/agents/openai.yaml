@@ -1,6 +1,0 @@
-interface:
-  display_name: "Improve architecture"
-  short_description: "Find structural changes that pay for themselves"
-
-policy:
-  allow_implicit_invocation: false

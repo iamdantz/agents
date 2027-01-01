@@ -1,6 +1,0 @@
-interface:
-  display_name: "Diagnose bug"
-  short_description: "Prove the root cause before changing code"
-
-policy:
-  allow_implicit_invocation: false
