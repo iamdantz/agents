@@ -10,5 +10,5 @@ rm -rf "$copy/evals/results"
 sed -i.bak '/^disable-model-invocation: true$/d' "$copy"/skills/*/SKILL.md
 rm "$copy"/skills/*/SKILL.md.bak
 claude plugin eval "$copy" --trust-plugin --scaffold --no-publish \
-  --output-dir "$root/evals/results/$(date +%Y%m%d-%H%M%S)" "$@" \
+  --output-dir "$root/evals/results/$(date +%Y%m%d-%H%M%S)-$$" "$@" \
   --allow-tools Bash Write Edit

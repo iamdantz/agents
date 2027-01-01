@@ -1,5 +1,5 @@
 interface:
-  display_name: "Hand off session"
+  display_name: "Handoff"
   short_description: "Write a document so another session can continue"
 
 policy:

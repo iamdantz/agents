@@ -1,11 +1,11 @@
 ---
-name: develop-test-first
+name: tdd
 description: Builds a feature or fixes a bug in small cycles, with a failing test before each piece of code. Use when the user or the project asks for test-driven development, TDD, red-green-refactor or tests first. Skip it for prototypes, visual work and changes that existing tests already cover.
 argument-hint: "[behavior to build or fix]"
 disable-model-invocation: true
 ---
 
-# Develop test first
+# Test-driven development
 
 Build the change one behavior at a time, and let a failing test ask for each piece of code. Writing the test first shows that it can fail and makes you use the interface before you build it.
 

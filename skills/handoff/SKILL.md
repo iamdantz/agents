@@ -1,11 +1,11 @@
 ---
-name: handoff-session
+name: handoff
 description: Writes a handoff document in the system temporary directory so that a new session or another agent can continue the current work. Use when a conversation has grown long, when switching agents, or when pausing unfinished work. Skip it when the task is finished.
 argument-hint: "[what the next session will do]"
 disable-model-invocation: true
 ---
 
-# Hand off the session
+# Handoff
 
 Write one document that lets an agent with no access to this conversation continue the work. If the user said what the next session is for, select and order the content for that purpose.
 

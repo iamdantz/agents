@@ -1,11 +1,11 @@
 ---
-name: orchestrate-plan
+name: subagent-driven-development
 description: Carries out a written implementation plan by giving each task to a fresh subagent, checking every result and reviewing the whole change at the end. Use for long plans with several well-defined tasks that should run without supervision. Skip it for small or tightly coupled work, which is cheaper to do directly.
 argument-hint: "[plan file]"
 disable-model-invocation: true
 ---
 
-# Orchestrate a plan
+# Subagent-driven development
 
 Coordinate subagents through a written plan until all of it works. You keep the overview, the decisions and the final responsibility. Each subagent gets one task and only the context it needs, which keeps your own context small enough for a long run.
 
@@ -31,7 +31,7 @@ If you can't start subagents, follow the same steps yourself, one task at a time
 - the limits: stay within this task, and don't start other subagents
 - what to return: the commits, the checks it ran with their results, and any doubts, in a few lines
 
-**Check** the result against the brief. Read the diff and look at the test evidence, because a report of success is a claim. For a task that touches security, stored data, concurrency or a public interface, also ask a fresh subagent to review the diff. A separate reviewer for every small task costs more than it finds.
+**Check** the result against the brief. Run the tests and read the diff for missing requirements and for changes nobody asked for, because a report of success is a claim. Don't redo the task or test it beyond the specification; that spends the context you are trying to save. Ask a fresh subagent to review the diff only when the task touches security, stored data or concurrency.
 
 **Correct** problems by sending them back to the same subagent with the evidence. After two failed rounds, stop repeating: find out whether the brief, the plan or the approach is wrong, and change that.
 
@@ -47,6 +47,6 @@ Stop and ask only for a destructive or irreversible step, an effect outside the 
 
 ## Finish
 
-Run the full test suite. Then have one fresh subagent review the complete change against the plan, looking for missing requirements and for pieces that don't fit together. Check its findings yourself, fix the real ones, and rerun the affected tests.
+Run the full test suite. Then have one fresh subagent review the complete change against the plan. Ask it for missing requirements and for pieces that don't work together, each with an example that fails. Confirm what it finds, fix what the specification covers, and list the rest as follow-ups instead of widening the work.
 
 Report what was built, the decisions you made that the user should confirm, what failed or was left out, and the branch it is on. Leave merging and publishing to the user, and delete the progress file once everything is complete.

@@ -1,5 +1,5 @@
 ---
-tags: [develop-test-first]
+tags: [tdd]
 max_turns: 60
 timeout_seconds: 700
 allowed_tools: [Read, Glob, Grep, Skill, Agent, Write, Edit, Bash]
