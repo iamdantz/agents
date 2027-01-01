@@ -26,7 +26,7 @@ Skills, for both agents and every project (needs Node.js 22.20 or later):
 npx skills add iamdantz/agents -g -a claude-code -a codex
 ```
 
-Leave out `-g` to install them only in the current project. Update them with `npx skills update -g`. While this repository is private, the command needs Git access to it.
+Leave out `-g` to install them only in the current project. Update them with `npx skills update -g`.
 
 Global instructions, from the root of a clone of this repository. Existing files are not overwritten.
 
@@ -66,3 +66,7 @@ Measured on 2026-12-31 with Claude Opus 5.6, three runs per case and variant. Ea
 The projects in these cases are small. Other models and Codex were not measured.
 
 `evals/run.sh` runs the cases with `claude plugin eval`. Its runs use your plan or API credit, so set a limit, for example `evals/run.sh --runs 1 --max-cost-usd 5`. Its sandbox can block `git`, so the results above come from a separate runner. The three-turn interview is not among the cases in `evals/`.
+
+## License
+
+[MIT](LICENSE)

@@ -1,5 +1,6 @@
 {
   "name": "agents",
   "version": "1.0.0",
+  "license": "MIT",
   "description": "Manual skills for settling requirements and handing off unfinished work."
 }
